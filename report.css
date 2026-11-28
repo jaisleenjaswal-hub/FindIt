@@ -1,0 +1,135 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f6fc;
+    color: #172033;
+}
+
+header{
+    background-color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+header h2{
+    margin: 0;
+    color: #1557b0;
+}
+
+header a{
+    text-decoration: none;
+    color: #172033;
+}
+
+header h2 a{
+    color: #1557b0;
+}
+
+nav a{
+    margin-left: 20px;
+}
+
+.report-container{
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 32px;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.report-container h1{
+    margin-top: 0;
+    color: #1557b0;
+    text-align: center;
+}
+
+.intro{
+    text-align: center;
+    color: #667085;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+#reportForm{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#reportForm label{
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+#reportForm input,
+#reportForm select,
+#reportForm textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: white;
+}
+
+#reportForm textarea{
+    resize: vertical;
+}
+
+#reportForm input:focus,
+#reportForm select:focus,
+#reportForm textarea:focus{
+    outline: none;
+    border-color: #1557b0;
+    box-shadow: 0 0 0 3px rgba(21, 87, 176, 0.12);
+}
+
+#submitBtn{
+    margin-top: 18px;
+    padding: 13px;
+    background-color: #1557b0;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#submitBtn:hover{
+    background-color: #10458e;
+}
+
+#formMessage{
+    text-align: center;
+    font-weight: bold;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    color: #667085;
+    font-size: 14px;
+}
+
+@media (max_width: 700px) {
+    header{
+        padding: 16px 5%;
+    }
+    .report-container{
+        margin: 24px 16px;
+        padding: 22px;
+    }
+    nav a{
+        margin-left: 10px;
+    }
+}

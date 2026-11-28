@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Reports - FindIt</title>
+    <link rel="stylesheet" href="view-report(css).css">
+</head>
+<body>
+    <header>
+        <h1>FindIt - Campus Lost & Found</h1>
+        <a href="index.html">Home</a>
+    </header>
+
+    <main>
+        <h2>Reported Items</h2>
+        <p>Browse items reported lost or found on campus.</p>
+        <label for="reportFilter">Filter Reports:</label>
+        <select id="reportFilter">
+            <option value="all">All Reports</option>
+            <option value="lost">Lost Items</option>
+            <option value="found">Found Items</option>
+        </select>
+
+        <div id="reportsContainer"></div>
+    </main>
+    <script src="view-report(js).js"></script>
+</body>
+</html>

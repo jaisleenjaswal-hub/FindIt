@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Item | FindIt</title>
+    <link rel="stylesheet" href="report.css">
+</head>
+<body>
+    <header>
+        <h2><a href="index.html">FindIt</a></h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+        </nav>
+    </header>
+
+    <main class="report-container">
+        <h1 id="formTitle">Report an Item</h1>
+        <p class="intro">Help your campus community reconnect with lost belongings.</p>
+        <form id="reportForm">
+            <label for="itemName">Item Name</label>
+            <input type="text" id="itemName" name="itemName" placeholder="e.g. Water bottle, ID Card" required><br><br>
+            <label for="itemCategory">Item Category</label>
+            <select id="itemCategory" name="category" required>
+                <option value="">Select a category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="ID Card">ID Card</option>
+                <option value="Books">Books</option>
+                <option value="Bags">Bags</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Other">Other</option>
+            </select><br><br>
+            <label for="itemDescription">Item Description</label>
+            <textarea id="itemDescription" name="description" placeholder="Describe the item and any identifying features" rows="4" required></textarea><br><br>
+            <label for="itemLocation">Location</label>
+            <input type="text" id="itemLocation" name="location" placeholder="where was it lost or found?" required><br><br>
+            <label for="itemDate">Date</label>
+            <input type="date" id="itemDate" name="itemDate" required><br><br>
+            <label for="itemContact">Contact Information</label>
+            <input
+                    type="text"
+                    id="itemContact"
+                    name="itemContact"
+                    placeholder="Enter your campus email"
+                    required
+            ><br><br>
+            <button type="submit" id="submitBtn">Submit Report</button>
+            <p id="formMessage" role="status"></p>
+        </form>
+    </main>
+
+    <footer>
+        <p>FindIt &copy; 2026 | Made for Campus Life</p>
+    </footer>
+
+    <script src="report.js"></script>
+</body>
+</html>
